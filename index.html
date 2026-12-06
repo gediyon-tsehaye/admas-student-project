@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admas University - Bishoftu Campus</title>
+    <meta name="description" content="Admas University, Bishoftu Campus. Explore undergraduate, postgraduate, TVET and distance learning programs, and register online.">
+    <meta name="theme-color" content="#1ab5f1">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Admas University - Bishoftu Campus">
+    <meta property="og:description" content="Quality education for your future career. Explore our programs and register online.">
+    <link rel="icon" type="image/png" href="admas.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <a class="brand" href="#home">
+            <img src="admas.png" alt="Admas University logo" width="50" height="50">
+            <h1>Admas University - Bishoftu Campus</h1>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false">Menu</button>
+
+        <nav id="mainNav" aria-label="Main">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#departments">Departments</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <noscript>
+        <p class="noscript">This website needs JavaScript to show programs, news and the registration form. Please enable JavaScript or contact the campus directly.</p>
+    </noscript>
+
+    <main id="main">
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h2>Quality education for your future career</h2>
+                <p>Explore undergraduate, postgraduate, TVET and distance learning programs at Admas University, Bishoftu Campus, and register online in minutes.</p>
+                <div class="hero-actions">
+                    <a href="#register" class="btn">Register now</a>
+                    <a href="#departments" class="btn btn-light">Explore programs</a>
+                </div>
+            </div>
+            <div class="hero-visual" id="heroVisual">
+                <img src="admas.png" alt="" width="380" height="380">
+            </div>
+        </section>
+
+        <section class="stats" aria-label="Admas University at a glance">
+            <div class="stat"><strong id="statFounded">1998</strong><span>Year founded</span></div>
+            <div class="stat"><strong id="statLevels">4</strong><span>Program levels</span></div>
+            <div class="stat"><strong id="statDepartments">13</strong><span>Departments</span></div>
+            <div class="stat"><strong id="statPrograms">21</strong><span>Programs offered</span></div>
+        </section>
+
+        <section class="slider" id="slider" aria-roledescription="carousel" aria-label="Campus highlights">
+            <div class="slide" id="slide">
+                <div class="slide-img" id="layerA"></div>
+                <div class="slide-img" id="layerB"></div>
+                <div class="slide-caption" id="slideCaption" aria-live="off"></div>
+            </div>
+            <button type="button" class="slider-btn prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
+            <button type="button" class="slider-btn next" id="nextBtn" aria-label="Next slide">&#10095;</button>
+            <button type="button" class="slider-pause" id="pauseBtn" aria-label="Pause slideshow">&#10074;&#10074;</button>
+            <div class="dots" id="dots"></div>
+        </section>
+
+        <section id="about">
+            <h2>About Admas University</h2>
+            <p class="section-intro">Our history, and what we stand for.</p>
+            <div class="about-layout">
+                <div>
+                    <h3 class="about-heading">Our history</h3>
+                    <div class="timeline" id="timeline"></div>
+                </div>
+
+                <div class="about-side">
+                    <h3 class="about-heading">Vision, mission and goals</h3>
+                    <p class="about-hint">Tap Mission or Goals to read more.</p>
+
+                    <div class="vm-card vision">
+                        <h4>Vision</h4>
+                        <p>Admas University envisions to become &ldquo;one of the leading private higher education institutions in terms of Technology supported Quality Education and Training, Research, Community Engagement in East Africa by 2035&rdquo;.</p>
+                    </div>
+
+                    <details class="vm-card">
+                        <summary>Mission</summary>
+                        <ul>
+                            <li>Provide technology-supported quality higher education at all levels for an affordable price through regular, continuing, and distance education modes to produce competent professionals who can support the development endeavors of the country.</li>
+                            <li>Conduct quality and outcome-based training to produce middle-level human resources and supply them to the industry.</li>
+                            <li>Undertake research that helps to solve the economic and social problems of the country and adds new human and material values to society.</li>
+                            <li>Produce competent entrepreneurs who could contribute to the technology transfer endeavors of the country.</li>
+                            <li>Render consultancy and short-term training services to businesses, government, and non-government organizations to help them accomplish their objectives competently.</li>
+                            <li>Engage in University-Industry linkages and community services to fulfill social responsibilities expected of it as an academic institution.</li>
+                        </ul>
+                    </details>
+
+                    <details class="vm-card">
+                        <summary>Goals</summary>
+                        <p>In order to meet and exceed the quality and standard requirements of students, trainees, and stakeholders, the goals of AU are to:</p>
+                        <ol>
+                            <li>Create a competent, motivated, adaptable, and innovative workforce for the country, which can contribute to poverty reduction and social and economic development by facilitating demand-driven, high-quality technical and vocational education and training, relevant to all sectors of the economy.</li>
+                            <li>Promote the entrepreneurial development plans of the country through the TVET programmes.</li>
+                            <li>Offer research-led diversified programmes that are relevant to the country.</li>
+                            <li>Prepare trainees with the necessary theoretical knowledge, skills, and attitudes so that they can fit for the purpose.</li>
+                            <li>Undertake research on local, national, and international issues and problems.</li>
+                            <li>Create national and international links.</li>
+                        </ol>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="departments">
+            <h2>Academic departments</h2>
+            <p class="pick-label" id="pickLabel">Choose a program level to see its departments:</p>
+            <div class="toolbar">
+                <div class="filters waiting" id="filters" role="group" aria-labelledby="pickLabel"></div>
+                <input type="search" id="searchBox" placeholder="Search in this level..." aria-label="Search departments in this level" hidden>
+                <button type="button" class="btn btn-light btn-small" id="closeLevel" hidden>&times; Close</button>
+            </div>
+            <div class="cards" id="departmentList"></div>
+            <p class="no-results" id="noResults" role="status" hidden>No program found. Try another word.</p>
+            <div class="admission" id="levelAdmission" hidden></div>
+        </section>
+
+        <section id="apply">
+            <h2>How to apply</h2>
+            <p class="apply-intro">Three simple steps, from choosing a program to completing your enrollment.</p>
+            <ol class="apply-steps">
+                <li>
+                    <span class="apply-num" aria-hidden="true">1</span>
+                    <h3>Choose a program</h3>
+                    <p>Pick a program level, then open any department to see its courses and admission requirements.</p>
+                    <a href="#departments">Browse departments</a>
+                </li>
+                <li>
+                    <span class="apply-num" aria-hidden="true">2</span>
+                    <h3>Register online</h3>
+                    <p>Fill in the registration form and keep the reference ID you receive.</p>
+                    <a href="#register">Open the form</a>
+                </li>
+                <li>
+                    <span class="apply-num" aria-hidden="true">3</span>
+                    <h3>Bring your documents</h3>
+                    <p>Take your reference ID and your academic documents to the Bishoftu Campus registrar to complete enrollment.</p>
+                    <a href="#contact">See contact details</a>
+                </li>
+            </ol>
+        </section>
+
+        <section id="news">
+            <h2>News and announcements</h2>
+            <p class="section-intro">Notices and updates from the Bishoftu Campus.</p>
+            <div class="cards" id="newsList"></div>
+            <div class="news-more">
+                <button type="button" class="btn btn-light" id="newsMore" aria-expanded="false" aria-controls="newsList" hidden>View more news</button>
+            </div>
+        </section>
+
+        <section id="register">
+            <h2>Student registration</h2>
+            <p class="register-intro">Fill in the form and get your reference ID right away. It takes about two minutes.</p>
+
+            <div class="register-layout">
+            <aside class="register-info" aria-label="Before you register">
+                <h3>Start your journey with Admas</h3>
+                <p>Register online, then finish your enrollment at the Bishoftu Campus registrar.</p>
+                <p class="info-map"><a href="https://maps.app.goo.gl/DWgutmpvfEEUpr8r5" target="_blank" rel="noopener">Google Maps location</a></p>
+
+                <h4>What you will need</h4>
+                <ul class="info-list">
+                    <li>A working email address</li>
+                    <li>Your phone number</li>
+                    <li>The program level and department you want</li>
+                </ul>
+
+                <h4>What happens next</h4>
+                <ul class="info-list">
+                    <li>You get a reference ID as soon as you submit</li>
+                    <li>Bring it, with your academic documents, to the campus registrar</li>
+                </ul>
+
+                <div class="info-help">
+                    <h4>Need help?</h4>
+                    <p><a href="tel:+251115508808">0115-50-88-08/10</a><br>
+                    <a href="mailto:info@admasuniversity.edu.et">info@admasuniversity.edu.et</a></p>
+                </div>
+            </aside>
+
+            <div class="register-main">
+            <form id="registerForm" novalidate>
+                <div class="field full">
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g. Abebe Kebede" autocomplete="name" required aria-describedby="fullNameError">
+                    <small class="error" id="fullNameError" aria-live="polite"></small>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required aria-describedby="emailError">
+                    <small class="error" id="emailError" aria-live="polite"></small>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="09XXXXXXXX" autocomplete="tel" inputmode="tel" required aria-describedby="phoneError">
+                    <small class="error" id="phoneError" aria-live="polite"></small>
+                </div>
+
+                <div class="field">
+                    <label for="level">Program level</label>
+                    <select id="level" name="level" required aria-describedby="levelError">
+                        <option value="" disabled selected hidden>Choose a level</option>
+                    </select>
+                    <small class="error" id="levelError" aria-live="polite"></small>
+                </div>
+
+                <div class="field">
+                    <label for="department">Department</label>
+                    <select id="department" name="department" disabled required aria-describedby="departmentError">
+                        <option value="" disabled selected hidden>Choose a level first</option>
+                    </select>
+                    <small class="error" id="departmentError" aria-live="polite"></small>
+                </div>
+
+                <p class="error form-status" id="formStatus" role="alert"></p>
+                <button type="submit" class="btn" id="submitBtn">Register</button>
+            </form>
+
+            <div class="confirmation" id="confirmation" hidden>
+                <div class="confirm-head">
+                    <span class="badge">Registration received</span>
+                    <h3 id="confirmTitle" tabindex="-1">Admas University &mdash; Bishoftu Campus</h3>
+                    <p class="thanks">Thank you for registering, <span id="confirmName"></span>!</p>
+                    <p class="confirm-sub">Here is a summary of what you entered:</p>
+                </div>
+                <div class="confirm-body">
+                    <dl class="summary" id="summary"></dl>
+                    <p class="next-step" id="nextStep"></p>
+                    <div class="confirm-actions">
+                        <button type="button" class="btn" id="downloadBtn">Download confirmation</button>
+                        <button type="button" class="btn btn-light" id="printBtn">Print or save as PDF</button>
+                        <button type="button" class="btn btn-light" id="newRegBtn">Register another student</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog class="course-dialog" id="courseDialog" aria-labelledby="dialogTitle">
+        <div class="dialog-head">
+            <div>
+                <p class="dialog-level" id="dialogLevel"></p>
+                <h3 id="dialogTitle"></h3>
+            </div>
+            <button type="button" class="dialog-x" id="dialogX" aria-label="Close course details">&times;</button>
+        </div>
+        <div class="dialog-body" id="dialogBody"></div>
+        <div class="dialog-foot">
+            <button type="button" class="btn" id="dialogRegister">Register for this program</button>
+            <button type="button" class="btn btn-light" id="dialogClose">Close</button>
+        </div>
+    </dialog>
+
+    <dialog class="course-dialog" id="newsDialog" aria-labelledby="newsDialogTitle">
+        <div class="dialog-head">
+            <div>
+                <p class="dialog-level" id="newsDialogMeta"></p>
+                <h3 id="newsDialogTitle"></h3>
+            </div>
+            <button type="button" class="dialog-x" id="newsDialogX" aria-label="Close announcement">&times;</button>
+        </div>
+        <div class="dialog-body" id="newsDialogBody"></div>
+        <div class="dialog-foot">
+            <button type="button" class="btn btn-light" id="newsDialogClose">Close</button>
+        </div>
+    </dialog>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="admas.png" alt="" width="72" height="72" loading="lazy">
+                <p><strong>Admas University</strong><br>Bishoftu Campus</p>
+            </div>
+
+            <div>
+                <h3>Contact us</h3>
+                <ul>
+                    <li>Email: <a href="mailto:info@admasuniversity.edu.et">info@admasuniversity.edu.et</a></li>
+                    <li>Phone: <a href="tel:+251115508808">0115-50-88-08/10</a></li>
+                    <li>Location: <a href="https://maps.app.goo.gl/DWgutmpvfEEUpr8r5" target="_blank" rel="noopener">Google Maps</a></li>
+                    <li>Fax: 0115-50-89-01</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Follow us on</h3>
+                <ul>
+                    <li><a href="https://web.facebook.com/AdmasUni" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://t.me/+mD-eLq768bJiZjc0" target="_blank" rel="noopener">Telegram</a></li>
+                    <li><a href="https://www.linkedin.com/company/admas-universityeth/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://www.tiktok.com/@admasuniversityofficial" target="_blank" rel="noopener">TikTok</a></li>
+                    <li><a href="https://www.youtube.com/@admasuniversity6059" target="_blank" rel="noopener">YouTube</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#about">About the university</a></li>
+                    <li><a href="#departments">Academic departments</a></li>
+                    <li><a href="#news">News and announcements</a></li>
+                    <li><a href="#register">Student registration</a></li>
+                    <li><a href="https://web.admasuniversity.edu.et/" target="_blank" rel="noopener">Official website (All Campus)</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">&copy; <span id="year">2026</span> Admas University, Bishoftu Campus &middot; Student project, not the official website</p>
+
+            <details class="built-by">
+                <summary>Built by &middot; Group 3 members</summary>
+                <ul>
+                    <li>Betsegaw Bikila</li>
+                    <li>Dagmi Teshome</li>
+                    <li>Gediyon Tsehaye</li>
+                    <li>Gezahegn Tsegaye</li>
+                    <li>Sifan Tegegn</li>
+                </ul>
+            </details>
+        </div>
+    </footer>
+
+    <button type="button" class="to-top" id="toTop" aria-label="Back to top">&#8593;</button>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
